@@ -37,7 +37,7 @@ const PRIVACY_RULES: Rule[] = [
 ];
 
 // Emails that are fine to publish: no-reply addresses used in commit trailers.
-const ALLOWED_EMAIL = /^(noreply@anthropic\.com|[A-Za-z0-9._+-]*noreply@users\.noreply\.github\.com|[0-9]+\+[A-Za-z0-9-]+@users\.noreply\.github\.com)$/i;
+const ALLOWED_EMAIL = /^(noreply@anthropic\.com|support@github\.com|[A-Za-z0-9._+-]*noreply@users\.noreply\.github\.com|[0-9]+\+[A-Za-z0-9-]+@users\.noreply\.github\.com)$/i;
 
 const FORBIDDEN_FILES = [
   /(^|\/)\.env(\..*)?$/, /\.(pem|key|p12|pfx|keystore|jks)$/i, /(^|\/)id_(rsa|dsa|ecdsa|ed25519)(\.pub)?$/,
