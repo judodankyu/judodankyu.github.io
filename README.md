@@ -13,6 +13,12 @@ Every technique from the 2026 Belt Grades Guide, each linked to its official Kod
 - `PRODUCT.md` — who the site is for and what it must do
 - `DESIGN.md` — the visual system (Hashimoto Gahō landscape style); `.impeccable/` holds its sidecar and the design brief
 
+## Content and licence
+
+The code is licensed under the MIT licence (see `LICENSE`). It does not cover the content.
+
+The grades, technique wording and grading pathway follow the IJF Belt Grades Guide 2026 and the IJF colour-belt programme 2026. The International Judo Federation holds the copyright to those documents. The technique videos are Kodokan's. This site is not endorsed by the IJF or the Kodokan. The grading pathway is a reference, not an official grading rule: each federation or club decides how the programme applies.
+
 ## Commands
 
 ```sh
