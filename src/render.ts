@@ -77,11 +77,11 @@ function row(t: Technique, n: number): Html {
   </a></li>`;
 }
 
-/** One line linking a grade to its step on the grading pathway page (the dan grades have no minimum time, so no "Grading:" lead-in). */
+/** One line linking a grade to its step on the grading pathway page. */
 function grading(b: Belt): Html | "" {
   const step = STEP_FOR_GRADE.get(b.id);
   if (!step) return "";
-  return html`<p class="grading">${step.minimum ? `Grading: minimum ${step.minimum}. ` : ""}<a href="./progression/#${step.id}">Objectives and examination<span class="sr-only"> for ${grade(b)}</span></a></p>`;
+  return html`<p class="grading"><a href="./progression/#${step.id}">Objectives and examination<span class="sr-only"> for ${grade(b)}</span></a></p>`;
 }
 
 function beltSection(b: Belt): Html {
