@@ -81,7 +81,7 @@ function row(t: Technique, n: number): Html {
 function grading(b: Belt): Html | "" {
   const step = STEP_FOR_GRADE.get(b.id);
   if (!step) return "";
-  return html`<p class="grading">${step.minimum ? `Grading: minimum ${step.minimum}. ` : ""}<a href="./progression/#${step.id}">Objectives and examination</a></p>`;
+  return html`<p class="grading">${step.minimum ? `Grading: minimum ${step.minimum}. ` : ""}<a href="./progression/#${step.id}">Objectives and examination<span class="sr-only"> for ${grade(b)}</span></a></p>`;
 }
 
 function beltSection(b: Belt): Html {
